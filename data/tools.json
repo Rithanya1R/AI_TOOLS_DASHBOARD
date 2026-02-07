@@ -1,0 +1,147 @@
+{
+  "tools": [
+    {
+      "id": "1",
+      "name": "ChatGPT",
+      "description": "Advanced conversational AI for natural language understanding and generation",
+      "category": "Text",
+      "website": "https://chat.openai.com",
+      "icon": "💬",
+      "tags": ["conversation", "writing", "coding"],
+      "featured": true,
+      "dateAdded": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "name": "Midjourney",
+      "description": "AI art generator creating stunning images from text descriptions",
+      "category": "Image",
+      "website": "https://midjourney.com",
+      "icon": "🎨",
+      "tags": ["art", "generation", "design"],
+      "featured": true,
+      "dateAdded": "2024-01-20"
+    },
+    {
+      "id": "3",
+      "name": "GitHub Copilot",
+      "description": "AI pair programmer that helps you write code faster",
+      "category": "Code",
+      "website": "https://github.com/features/copilot",
+      "icon": "💻",
+      "tags": ["coding", "autocomplete", "development"],
+      "featured": true,
+      "dateAdded": "2024-01-10"
+    },
+    {
+      "id": "4",
+      "name": "ElevenLabs",
+      "description": "Realistic AI voice generation and text-to-speech technology",
+      "category": "Audio",
+      "website": "https://elevenlabs.io",
+      "icon": "🎙️",
+      "tags": ["voice", "speech", "audio"],
+      "featured": false,
+      "dateAdded": "2024-01-25"
+    },
+    {
+      "id": "5",
+      "name": "Runway ML",
+      "description": "Creative AI tools for video editing and generation",
+      "category": "Video",
+      "website": "https://runwayml.com",
+      "icon": "🎬",
+      "tags": ["video", "editing", "generation"],
+      "featured": false,
+      "dateAdded": "2024-02-01"
+    },
+    {
+      "id": "6",
+      "name": "Notion AI",
+      "description": "AI-powered writing assistant integrated into Notion workspace",
+      "category": "Productivity",
+      "website": "https://notion.so/product/ai",
+      "icon": "📝",
+      "tags": ["writing", "notes", "productivity"],
+      "featured": false,
+      "dateAdded": "2024-01-18"
+    },
+    {
+      "id": "7",
+      "name": "DALL-E 3",
+      "description": "Advanced AI image generator with exceptional detail and accuracy",
+      "category": "Image",
+      "website": "https://openai.com/dall-e-3",
+      "icon": "🖼️",
+      "tags": ["image", "art", "generation"],
+      "featured": true,
+      "dateAdded": "2024-01-12"
+    },
+    {
+      "id": "8",
+      "name": "Claude",
+      "description": "AI assistant focused on helpful, harmless, and honest interactions",
+      "category": "Text",
+      "website": "https://claude.ai",
+      "icon": "🤖",
+      "tags": ["conversation", "analysis", "writing"],
+      "featured": true,
+      "dateAdded": "2024-01-08"
+    },
+    {
+      "id": "9",
+      "name": "Cursor",
+      "description": "AI-powered code editor built for productivity",
+      "category": "Code",
+      "website": "https://cursor.sh",
+      "icon": "⚡",
+      "tags": ["coding", "editor", "AI"],
+      "featured": false,
+      "dateAdded": "2024-02-05"
+    },
+    {
+      "id": "10",
+      "name": "Synthesia",
+      "description": "Create AI-generated videos with virtual presenters",
+      "category": "Video",
+      "website": "https://synthesia.io",
+      "icon": "📹",
+      "tags": ["video", "avatar", "presentation"],
+      "featured": false,
+      "dateAdded": "2024-01-30"
+    },
+    {
+      "id": "11",
+      "name": "Grammarly",
+      "description": "AI writing assistant for grammar, spelling, and style",
+      "category": "Productivity",
+      "website": "https://grammarly.com",
+      "icon": "✍️",
+      "tags": ["writing", "grammar", "productivity"],
+      "featured": false,
+      "dateAdded": "2024-01-05"
+    },
+    {
+      "id": "12",
+      "name": "Stable Diffusion",
+      "description": "Open-source AI image generation model",
+      "category": "Image",
+      "website": "https://stability.ai",
+      "icon": "🌌",
+      "tags": ["image", "open-source", "generation"],
+      "featured": false,
+      "dateAdded": "2024-01-22"
+    },
+    {
+        "id": "13",
+        "name": "Your Tool Name",
+        "description": "Brief description",
+        "category": "Text",
+        "website": "https://example.com",
+        "icon": "🎯",
+        "tags": ["tag1", "tag2"],
+        "featured": false,
+        "dateAdded": "2024-02-07"
+    }
+  ]
+}
